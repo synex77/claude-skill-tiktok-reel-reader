@@ -1,6 +1,6 @@
 # tiktok-reel-reader
 
-Claude Code için Türkçe skill. Ne zaman ve nasıl çalıştığı `SKILL.md` içinde.
+Claude Code için tiktokda buldugunuz skilleri birine mesaj at ve sana yorum atsın diyenlere inat videoyu kopyalayin bu skilli kullanip claudeeye atin ve bu skilli bul kur demeniz yeterlidir. Ne zaman ve nasıl çalıştığı `SKILL.md` içinde.
 
 ## Kurulum
 
